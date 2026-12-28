@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+capturas/
+.tools/
+_pkg/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+llave.bin
+.env
+*.log
